@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZAHELL FUND - Global Investment Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav-logo">AZAHELL</div>
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#analytics" class="nav-link">Growth Analytics</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container container">
+            <div class="hero-content">
+                <h1 class="hero-title">Global Fund Management for a Stronger Financial Future</h1>
+                <p class="hero-subtitle">Building wealth through strategic investments and trusted partnerships across international markets</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">Invest Now</a>
+                    <a href="#contact" class="btn btn-secondary btn-large">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About AZAHELL FUND</h2>
+                <p class="section-subtitle">Your Trusted Partner in Global Wealth Management</p>
+            </div>
+            <div class="about-content">
+                <p class="about-text">
+                    AZAHELL FUND is an international investment firm dedicated to delivering exceptional wealth growth through strategic portfolio management and global market expertise. With a commitment to transparency, security, and long-term value creation, we serve as your trusted partner in navigating the complexities of modern financial markets. Our team of seasoned professionals leverages cutting-edge analytics and proven investment strategies to help you achieve your financial goals.
+                </p>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3 class="feature-title">Secure Investments</h3>
+                        <p class="feature-text">Bank-grade security and regulatory compliance</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h3 class="feature-title">Global Strategy</h3>
+                        <p class="feature-text">Diversified international market access</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h3 class="feature-title">Long-Term Growth</h3>
+                        <p class="feature-text">Sustainable wealth building strategies</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive Investment Solutions</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3 class="service-title">Portfolio Management</h3>
+                    <p class="service-text">Customized investment portfolios tailored to your risk profile and financial objectives</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💰</div>
+                    <h3 class="service-title">Wealth Growth Plans</h3>
+                    <p class="service-text">Strategic wealth accumulation programs designed for sustainable long-term returns</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title">International Market Investment</h3>
+                    <p class="service-text">Access to global markets with expert guidance and local market intelligence</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3 class="service-title">Risk Control & Transparency</h3>
+                    <p class="service-text">Advanced risk management with full transparency and regular performance reporting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Growth Analytics Section -->
+    <section class="analytics" id="analytics">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Growth Analytics</h2>
+                <p class="section-subtitle">Track Our Performance</p>
+            </div>
+            <div class="analytics-content">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="2500">0</div>
+                        <div class="stat-label">Active Investors</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="450">0</div>
+                        <div class="stat-label">Funds Managed (M)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">Success Rate (%)</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+                <div class="chart-container">
+                    <h3 class="chart-title">Monthly Deposits Growth</h3>
+                    <canvas id="growthChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client Testimonials</h2>
+                <p class="section-subtitle">What Our Investors Say</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"AZAHELL FUND has transformed my investment portfolio. Their professional approach and consistent returns have exceeded my expectations. I trust them completely with my financial future."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JM</div>
+                        <div class="author-info">
+                            <h4 class="author-name">James Mitchell</h4>
+                            <p class="author-role">CEO, Tech Innovations</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The transparency and security offered by AZAHELL is unmatched. Their global investment strategies have helped me diversify my wealth across multiple markets with confidence."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-info">
+                            <h4 class="author-name">Sarah Chen</h4>
+                            <p class="author-role">Managing Director, Global Ventures</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Working with AZAHELL FUND has been a game-changer. Their expert team provides personalized service and delivers consistent growth year after year. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RA</div>
+                        <div class="author-info">
+                            <h4 class="author-name">Robert Anderson</h4>
+                            <p class="author-role">Entrepreneur & Investor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Start Your Investment Journey Today</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-info-title">Contact Information</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>0991053717</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>abeltesfaydm@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Location</h4>
+                            <p>Addis Ababa, Ethiopia</p>
+                            <p class="text-muted">Global Office</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" class="form-input form-textarea" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large btn-block">Send Message</button>
+                    <div class="form-message" id="form-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">AZAHELL FUND</h3>
+                    <p class="footer-text">Global investment management for a stronger financial future</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#analytics">Analytics</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AZAHELL FUND. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
